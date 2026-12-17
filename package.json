@@ -1,0 +1,9 @@
+{
+  "name": "mysql-config-task",
+  "version": "1.0.0",
+  "description": "Task 10: MySQL environment with a limited app user and a Node.js read script",
+  "main": "src/read_menu.js",
+  "scripts": { "start": "node src/read_menu.js" },
+  "dependencies": { "dotenv": "^16.4.5", "mysql2": "^3.11.0" },
+  "license": "ISC"
+}
